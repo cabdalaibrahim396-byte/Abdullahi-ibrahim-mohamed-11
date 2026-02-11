@@ -1,0 +1,80 @@
+/* Body guud */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #87eb8c;
+    /* Sky blue background */
+    color: #be1111;
+    /* Qoraal madow fudud oo la akhrin karo */
+    text-align: center;
+    /* Dhexda keen qoraalka guud */
+}
+
+/* Inputs iyo button */
+input,
+button {
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 2px solid #878eeb;
+    /* Sky blue border */
+    border-radius: 8px;
+    /* Geesaska wareegsan */
+    outline: none;
+    transition: all 0.3s ease;
+    /* Smooth effect marka la hover gareeyo */
+}
+
+/* Marka user hover gareeyo input ama button */
+input:hover,
+button:hover {
+    border-color: #00bfff;
+    /* Sky blue xoog leh marka la hover gareeyo */
+    box-shadow: 0 0 5px #add8e6;
+    /* Shadow fudud */
+}
+
+/* Button gaar ah */
+button {
+    background-color: #87ceeb;
+    /* Sky blue button */
+    color: white;
+    /* Qoraal cad */
+    cursor: 
+    /* Mouse-ka muujinaya clickable */
+}
+
+/* Hover gaar ah button */
+button:hover {
+    background-color: #00bfff;
+    /* Sky blue xoog leh */
+}
+
+/* Fariinta msg */
+#message {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Liiska akoonada */
+#accountList {
+    margin-top: 15px;
+    list-style-type: none;
+    /* Remove bullets */
+    padding-left: 0;
+}
+
+/* Liiska items */
+#accountList li {
+    background-color: #87ceeb;
+    /* Blue fudud */
+    color: white;
+    /* Qoraal cad */
+    border: 1px solid #3399ff;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 8px;
+    text-align: center;
+    /* Dhexda keen qoraalka liiska */
+    font-weight: bold;
+}
